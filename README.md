@@ -317,7 +317,7 @@ A curated selection of application, backend, IoT, and security-focused work. Eac
 
 <p align="center">
   <strong>Have an idea, opportunity, or project in mind?</strong><br>
-  I'm open to internships, collaborations, and meaningful software or cybersecurity work.
+  I'm open to internships, collaborations, and meaningful software or cybersecurity work..
 </p>
 
 <div align="center">
