@@ -4,7 +4,13 @@
 
 <h3>Hi, I'm Injmam Ansari 👋</h3>
 
-<p><strong>BCA Student · Cybersecurity Intern · Backend &amp; Full-Stack Developer</strong></p>
+<a href="https://github.com/injmam089"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=34D399&center=true&vCenter=true&width=600&lines=BCA+Student+%40+Integral+University;Cybersecurity+Intern+%F0%9F%9B%A1%EF%B8%8F;Java+%26+Spring+Boot+Backend+Developer;Full-Stack+Builder+%7C+React+%C2%B7+Next.js;Build+%C2%B7+Break+%C2%B7+Secure+%C2%B7+Improve" alt="Typing intro: BCA Student, Cybersecurity Intern, Spring Boot Backend Developer, Full-Stack Builder"></a>
+
+<p>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=injmam089.injmam089&left_text=Profile%20views&left_color=%23334155&right_color=%23059669" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/injmam089?label=Followers&style=flat-square&color=0369a1" alt="GitHub followers">
+  <img src="https://img.shields.io/badge/Based%20in-Lucknow%2C%20India-334155?style=flat-square" alt="Lucknow, India">
+</p>
 
 <p>
   <a href="https://portfolio-mauve-mu-33.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -28,6 +34,50 @@ I like understanding how systems work, how they fail, and how to make them harde
 - 🌐 **Full-stack** — React, Next.js, TypeScript, Prisma, Docker
 - 🌱 **Currently learning** — Cloud computing, DevSecOps, secure deployment
 - 🤝 **Open to** — internships, collaborations, and open-source security/backend work
+
+---
+
+## ⚡ Live on GitHub
+
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
+
+#### 🛠️ Latest updated projects
+
+<!-- LATEST-PROJECTS:START -->
+| Project | What it does | Language | Updated |
+|---|---|---|---|
+| [**owasp-sqli-xss-audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | OWASP vulnerability assessment and secure code remediation for SQL Injection... | PHP | today |
+| [**sha256-file-integrity-monitor**](https://github.com/injmam089/sha256-file-integrity-monitor) | Python-based File Integrity Monitoring (FIM) tool using SHA-256 cryptographic... | Python | 6 days ago |
+| [**security-policy-gap-analysis**](https://github.com/injmam089/security-policy-gap-analysis) | Cybersecurity policy review and gap analysis with NIST/ISO-aligned improvemen... | — | 11 days ago |
+| [**incident-response-simulation**](https://github.com/injmam089/incident-response-simulation) | Defensive Incident Response Simulation covering Incident Detection, Security... | — | 11 days ago |
+| [**network-security-assessment**](https://github.com/injmam089/network-security-assessment) | Hypothetical Network Security Assessment covering Network Segmentation, Vulne... | — | 11 days ago |
+<!-- LATEST-PROJECTS:END -->
+
+</td>
+<td width="45%" valign="top">
+
+#### 📡 Recent activity
+
+<!-- RECENT-ACTIVITY:START -->
+1. 🔨 Pushed updates to [owasp-sqli-xss-audit](https://github.com/injmam089/owasp-sqli-xss-audit) <sub>· today</sub>
+2. 📝 Opened an issue in [portfolio](https://github.com/injmam089/portfolio) <sub>· 5 days ago</sub>
+3. 🔨 Pushed updates to [sha256-file-integrity-monitor](https://github.com/injmam089/sha256-file-integrity-monitor) <sub>· 7 days ago</sub>
+4. 🔨 Pushed updates to [incident-response-simulation](https://github.com/injmam089/incident-response-simulation) <sub>· 11 days ago</sub>
+5. 🔨 Pushed updates to [network-security-assessment](https://github.com/injmam089/network-security-assessment) <sub>· 11 days ago</sub>
+6. 🔨 Pushed updates to [cyber-threat-landscape-analysis](https://github.com/injmam089/cyber-threat-landscape-analysis) <sub>· 11 days ago</sub>
+<!-- RECENT-ACTIVITY:END -->
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+<!-- LAST-UPDATED:START -->
+<sub>🔄 Auto-updated by GitHub Actions · last refresh 29 Nov 2026, 04:31 PM IST</sub>
+<!-- LAST-UPDATED:END -->
+</p>
 
 ---
 
@@ -161,6 +211,10 @@ Threat landscape analysis, network security configuration, incident response sim
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=injmam089&show_icons=true&include_all_commits=true&theme=forest&hide_border=true&bg_color=0b1220&text_color=cbd5e1&title_color=86efac&icon_color=34d399" height="165" alt="GitHub stats">
   <img src="https://streak-stats.demolab.com/?user=injmam089&theme=dark&background=0b1220&ring=34d399&fire=34d399&currStreakLabel=86efac&hide_border=true&timezone=Asia%2FKolkata" height="165" alt="GitHub streak">
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=injmam089&layout=compact&langs_count=8&hide_border=true&bg_color=0b1220&text_color=cbd5e1&title_color=86efac" height="165" alt="Top languages">
 </p>
 
 <picture>
