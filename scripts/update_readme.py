@@ -55,9 +55,9 @@ def latest_projects(limit=5):
         if r.get("homepage"):
             name += f" · [live]({r['homepage']})"
         desc = esc(r["description"])
-        if len(desc) > 80:
-            desc = desc[:77].rstrip() + "..."
-        rows.append(f"| {name} | {desc} | {r.get('language') or '—'} | {ago(r['pushed_at'])} |")
+        if len(desc) > 90:
+            desc = desc[:90].rsplit(" ", 1)[0].rstrip(",.;:-") + "…"
+        rows.append(f"| {name} | {desc} | {r.get('language') or 'Docs'} | {ago(r['pushed_at'])} |")
         if len(rows) - 2 >= limit:
             break
     return "\n".join(rows)

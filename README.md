@@ -39,26 +39,19 @@ I like understanding how systems work, how they fail, and how to make them harde
 
 ## ⚡ Live on GitHub
 
-<table width="100%">
-<tr>
-<td width="55%" valign="top">
-
-#### 🛠️ Latest updated projects
+### 🛠️ Latest updated projects
 
 <!-- LATEST-PROJECTS:START -->
 | Project | What it does | Language | Updated |
 |---|---|---|---|
-| [**owasp-sqli-xss-audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | OWASP vulnerability assessment and secure code remediation for SQL Injection... | PHP | today |
-| [**sha256-file-integrity-monitor**](https://github.com/injmam089/sha256-file-integrity-monitor) | Python-based File Integrity Monitoring (FIM) tool using SHA-256 cryptographic... | Python | 6 days ago |
-| [**security-policy-gap-analysis**](https://github.com/injmam089/security-policy-gap-analysis) | Cybersecurity policy review and gap analysis with NIST/ISO-aligned improvemen... | — | 11 days ago |
-| [**incident-response-simulation**](https://github.com/injmam089/incident-response-simulation) | Defensive Incident Response Simulation covering Incident Detection, Security... | — | 11 days ago |
-| [**network-security-assessment**](https://github.com/injmam089/network-security-assessment) | Hypothetical Network Security Assessment covering Network Segmentation, Vulne... | — | 11 days ago |
+| [**owasp-sqli-xss-audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | OWASP vulnerability assessment and secure code remediation for SQL Injection and… | PHP | today |
+| [**sha256-file-integrity-monitor**](https://github.com/injmam089/sha256-file-integrity-monitor) | Python-based File Integrity Monitoring (FIM) tool using SHA-256 cryptographic hashing… | Python | 6 days ago |
+| [**security-policy-gap-analysis**](https://github.com/injmam089/security-policy-gap-analysis) | Cybersecurity policy review and gap analysis with NIST/ISO-aligned improvement… | Docs | 11 days ago |
+| [**incident-response-simulation**](https://github.com/injmam089/incident-response-simulation) | Defensive Incident Response Simulation covering Incident Detection, Security Triage… | Docs | 11 days ago |
+| [**network-security-assessment**](https://github.com/injmam089/network-security-assessment) | Hypothetical Network Security Assessment covering Network Segmentation, Vulnerability… | Docs | 11 days ago |
 <!-- LATEST-PROJECTS:END -->
 
-</td>
-<td width="45%" valign="top">
-
-#### 📡 Recent activity
+### 📡 Recent activity
 
 <!-- RECENT-ACTIVITY:START -->
 1. 🔨 Pushed updates to [owasp-sqli-xss-audit](https://github.com/injmam089/owasp-sqli-xss-audit) <sub>· today</sub>
@@ -69,13 +62,9 @@ I like understanding how systems work, how they fail, and how to make them harde
 6. 🔨 Pushed updates to [cyber-threat-landscape-analysis](https://github.com/injmam089/cyber-threat-landscape-analysis) <sub>· 11 days ago</sub>
 <!-- RECENT-ACTIVITY:END -->
 
-</td>
-</tr>
-</table>
-
-<p align="center">
+<p align="right">
 <!-- LAST-UPDATED:START -->
-<sub>🔄 Auto-updated by GitHub Actions · last refresh 29 Nov 2026, 04:31 PM IST</sub>
+<sub>🔄 Auto-updated by GitHub Actions · last refresh 29 Nov 2026, 04:34 PM IST</sub>
 <!-- LAST-UPDATED:END -->
 </p>
 
