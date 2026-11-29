@@ -73,9 +73,9 @@ I like understanding how systems work, how they fail, and how to make them harde
 | Project | Description | Stack |
 |---|---|---|
 | [**Sentinel FIM**](https://github.com/injmam089/sentinel-fim) | File integrity monitoring with HMAC-authenticated baselines, real-time watching, SQLite evidence, and hardened reports (122 tests) | Python · SQLite · Watchdog |
-| [**BruteForce Sentinel**](https://github.com/injmam089/week-6-brute-force-sentinel) | SSH brute-force detection with sliding-window analysis, JSON alerts, and mitigation advice | Python |
-| [**OWASP Vulnerability Audit**](https://github.com/injmam089/week-8-owasp-vulnerability-audit) | SQL injection and XSS assessment with secure code remediation | PHP · OWASP |
-| [**SSH Auth Log Analyzer**](https://github.com/injmam089/week-5-log-extraction-auth-failure-aggregation) | Failed-login detection, IP aggregation, and security reporting from Linux auth logs | Python |
+| [**BruteForce Sentinel**](https://github.com/injmam089/bruteforce-sentinel) | SSH brute-force detection with sliding-window analysis, JSON alerts, and mitigation advice | Python |
+| [**OWASP Vulnerability Audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | SQL injection and XSS assessment with secure code remediation | PHP · OWASP |
+| [**SSH Auth Log Analyzer**](https://github.com/injmam089/ssh-auth-log-analyzer) | Failed-login detection, IP aggregation, and security reporting from Linux auth logs | Python |
 | [**Password Security Analyzer**](https://github.com/injmam089/password-strength-security-analyzer-web) | Privacy-first strength analysis and secure password generation — [live](https://password-strength-security-analyzer-zeta.vercel.app/) | JavaScript · Web Crypto API |
 
 <details>
@@ -112,15 +112,15 @@ Hands-on progression from network discovery and Linux hardening to log analysis,
 </picture>
 
 <p align="center">
-  <a href="https://github.com/injmam089/week-1-network-recon"><img src="https://img.shields.io/badge/W01-Network%20Recon-047857?style=flat-square" alt="Week 1"></a>
-  <a href="https://github.com/injmam089/week-2-port-auditing"><img src="https://img.shields.io/badge/W02-Port%20Audit-0369a1?style=flat-square" alt="Week 2"></a>
-  <a href="https://github.com/injmam089/week-3-linux-system-auditing"><img src="https://img.shields.io/badge/W03-Linux%20Audit-6d28d9?style=flat-square" alt="Week 3"></a>
-  <a href="https://github.com/injmam089/week-4-linux-hardening"><img src="https://img.shields.io/badge/W04-Hardening-a16207?style=flat-square" alt="Week 4"></a>
+  <a href="https://github.com/injmam089/network-reconnaissance-audit"><img src="https://img.shields.io/badge/W01-Network%20Recon-047857?style=flat-square" alt="Week 1"></a>
+  <a href="https://github.com/injmam089/tcp-udp-port-audit"><img src="https://img.shields.io/badge/W02-Port%20Audit-0369a1?style=flat-square" alt="Week 2"></a>
+  <a href="https://github.com/injmam089/linux-system-security-audit"><img src="https://img.shields.io/badge/W03-Linux%20Audit-6d28d9?style=flat-square" alt="Week 3"></a>
+  <a href="https://github.com/injmam089/linux-hardening-automation"><img src="https://img.shields.io/badge/W04-Hardening-a16207?style=flat-square" alt="Week 4"></a>
   <br>
-  <a href="https://github.com/injmam089/week-5-log-extraction-auth-failure-aggregation"><img src="https://img.shields.io/badge/W05-Log%20Analysis-0f766e?style=flat-square" alt="Week 5"></a>
-  <a href="https://github.com/injmam089/week-6-brute-force-sentinel"><img src="https://img.shields.io/badge/W06-BruteForce%20Sentinel-be185d?style=flat-square" alt="Week 6"></a>
-  <a href="https://github.com/injmam089/week-7-cryptographic-hashing-file-integrity-monitor"><img src="https://img.shields.io/badge/W07-File%20Integrity-1d4ed8?style=flat-square" alt="Week 7"></a>
-  <a href="https://github.com/injmam089/week-8-owasp-vulnerability-audit"><img src="https://img.shields.io/badge/W08-OWASP%20Audit-b91c1c?style=flat-square" alt="Week 8"></a>
+  <a href="https://github.com/injmam089/ssh-auth-log-analyzer"><img src="https://img.shields.io/badge/W05-Log%20Analysis-0f766e?style=flat-square" alt="Week 5"></a>
+  <a href="https://github.com/injmam089/bruteforce-sentinel"><img src="https://img.shields.io/badge/W06-BruteForce%20Sentinel-be185d?style=flat-square" alt="Week 6"></a>
+  <a href="https://github.com/injmam089/sha256-file-integrity-monitor"><img src="https://img.shields.io/badge/W07-File%20Integrity-1d4ed8?style=flat-square" alt="Week 7"></a>
+  <a href="https://github.com/injmam089/owasp-sqli-xss-audit"><img src="https://img.shields.io/badge/W08-OWASP%20Audit-b91c1c?style=flat-square" alt="Week 8"></a>
 </p>
 
 ### Cyber Security Analyst (Virtual Intern) · YuvaIntern
@@ -135,10 +135,10 @@ Threat landscape analysis, network security configuration, incident response sim
 </picture>
 
 <p align="center">
-  <a href="https://github.com/injmam089/week-1-cyber-threat-landscape-analysis"><img src="https://img.shields.io/badge/W01-Threat%20Landscape-047857?style=flat-square" alt="Week 1"></a>
-  <a href="https://github.com/injmam089/week-2-network-security-configuration"><img src="https://img.shields.io/badge/W02-Network%20Security-0369a1?style=flat-square" alt="Week 2"></a>
-  <a href="https://github.com/injmam089/week-3-incident-response-simulation"><img src="https://img.shields.io/badge/W03-Incident%20Response-6d28d9?style=flat-square" alt="Week 3"></a>
-  <a href="https://github.com/injmam089/week-4-security-policy-review"><img src="https://img.shields.io/badge/W04-Policy%20Review-a16207?style=flat-square" alt="Week 4"></a>
+  <a href="https://github.com/injmam089/cyber-threat-landscape-analysis"><img src="https://img.shields.io/badge/W01-Threat%20Landscape-047857?style=flat-square" alt="Week 1"></a>
+  <a href="https://github.com/injmam089/network-security-assessment"><img src="https://img.shields.io/badge/W02-Network%20Security-0369a1?style=flat-square" alt="Week 2"></a>
+  <a href="https://github.com/injmam089/incident-response-simulation"><img src="https://img.shields.io/badge/W03-Incident%20Response-6d28d9?style=flat-square" alt="Week 3"></a>
+  <a href="https://github.com/injmam089/security-policy-gap-analysis"><img src="https://img.shields.io/badge/W04-Policy%20Review-a16207?style=flat-square" alt="Week 4"></a>
 </p>
 
 ---
