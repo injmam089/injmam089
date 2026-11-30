@@ -44,7 +44,7 @@ I like understanding how systems work, how they fail, and how to make them harde
 <!-- LATEST-PROJECTS:START -->
 | Project | What it does | Language | Updated |
 |---|---|---|---|
-| [**owasp-sqli-xss-audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | OWASP vulnerability assessment and secure code remediation for SQL Injection and… | PHP | yesterday |
+| [**owasp-sqli-xss-audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | OWASP vulnerability assessment and secure code remediation for SQL Injection and… | PHP | today |
 | [**sha256-file-integrity-monitor**](https://github.com/injmam089/sha256-file-integrity-monitor) | Python-based File Integrity Monitoring (FIM) tool using SHA-256 cryptographic hashing… | Python | 7 days ago |
 | [**security-policy-gap-analysis**](https://github.com/injmam089/security-policy-gap-analysis) | Cybersecurity policy review and gap analysis with NIST/ISO-aligned improvement… | Docs | 12 days ago |
 | [**incident-response-simulation**](https://github.com/injmam089/incident-response-simulation) | Defensive Incident Response Simulation covering Incident Detection, Security Triage… | Docs | 12 days ago |
@@ -64,7 +64,7 @@ I like understanding how systems work, how they fail, and how to make them harde
 
 <p align="right">
 <!-- LAST-UPDATED:START -->
-<sub>🔄 Auto-updated by GitHub Actions · last refresh 30 Nov 2026, 02:16 AM IST</sub>
+<sub>🔄 Auto-updated by GitHub Actions · last refresh 30 Nov 2026, 12:54 PM IST</sub>
 <!-- LAST-UPDATED:END -->
 </p>
 
