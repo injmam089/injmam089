@@ -44,27 +44,27 @@ I like understanding how systems work, how they fail, and how to make them harde
 <!-- LATEST-PROJECTS:START -->
 | Project | What it does | Language | Updated |
 |---|---|---|---|
-| [**owasp-sqli-xss-audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | OWASP vulnerability assessment and secure code remediation for SQL Injection and… | PHP | 3 days ago |
-| [**sha256-file-integrity-monitor**](https://github.com/injmam089/sha256-file-integrity-monitor) | Python-based File Integrity Monitoring (FIM) tool using SHA-256 cryptographic hashing… | Python | 10 days ago |
-| [**security-policy-gap-analysis**](https://github.com/injmam089/security-policy-gap-analysis) | Cybersecurity policy review and gap analysis with NIST/ISO-aligned improvement… | Docs | 15 days ago |
-| [**incident-response-simulation**](https://github.com/injmam089/incident-response-simulation) | Defensive Incident Response Simulation covering Incident Detection, Security Triage… | Docs | 15 days ago |
-| [**network-security-assessment**](https://github.com/injmam089/network-security-assessment) | Hypothetical Network Security Assessment covering Network Segmentation, Vulnerability… | Docs | 15 days ago |
+| [**owasp-sqli-xss-audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | OWASP vulnerability assessment and secure code remediation for SQL Injection and… | PHP | 4 days ago |
+| [**sha256-file-integrity-monitor**](https://github.com/injmam089/sha256-file-integrity-monitor) | Python-based File Integrity Monitoring (FIM) tool using SHA-256 cryptographic hashing… | Python | 11 days ago |
+| [**security-policy-gap-analysis**](https://github.com/injmam089/security-policy-gap-analysis) | Cybersecurity policy review and gap analysis with NIST/ISO-aligned improvement… | Docs | 16 days ago |
+| [**incident-response-simulation**](https://github.com/injmam089/incident-response-simulation) | Defensive Incident Response Simulation covering Incident Detection, Security Triage… | Docs | 16 days ago |
+| [**network-security-assessment**](https://github.com/injmam089/network-security-assessment) | Hypothetical Network Security Assessment covering Network Segmentation, Vulnerability… | Docs | 16 days ago |
 <!-- LATEST-PROJECTS:END -->
 
 ### 📡 Recent activity
 
 <!-- RECENT-ACTIVITY:START -->
 1. 🔨 Pushed updates to [sentinel-fim](https://github.com/injmam089/sentinel-fim) <sub>· yesterday</sub>
-2. 🔨 Pushed updates to [owasp-sqli-xss-audit](https://github.com/injmam089/owasp-sqli-xss-audit) <sub>· 3 days ago</sub>
-3. 📝 Opened an issue in [portfolio](https://github.com/injmam089/portfolio) <sub>· 9 days ago</sub>
-4. 🔨 Pushed updates to [sha256-file-integrity-monitor](https://github.com/injmam089/sha256-file-integrity-monitor) <sub>· 10 days ago</sub>
-5. 🔨 Pushed updates to [incident-response-simulation](https://github.com/injmam089/incident-response-simulation) <sub>· 15 days ago</sub>
-6. 🔨 Pushed updates to [network-security-assessment](https://github.com/injmam089/network-security-assessment) <sub>· 15 days ago</sub>
+2. 🔨 Pushed updates to [owasp-sqli-xss-audit](https://github.com/injmam089/owasp-sqli-xss-audit) <sub>· 4 days ago</sub>
+3. 📝 Opened an issue in [portfolio](https://github.com/injmam089/portfolio) <sub>· 10 days ago</sub>
+4. 🔨 Pushed updates to [sha256-file-integrity-monitor](https://github.com/injmam089/sha256-file-integrity-monitor) <sub>· 11 days ago</sub>
+5. 🔨 Pushed updates to [incident-response-simulation](https://github.com/injmam089/incident-response-simulation) <sub>· 16 days ago</sub>
+6. 🔨 Pushed updates to [network-security-assessment](https://github.com/injmam089/network-security-assessment) <sub>· 16 days ago</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 <p align="right">
 <!-- LAST-UPDATED:START -->
-<sub>🔄 Auto-updated by GitHub Actions · last refresh 03 Dec 2026, 01:32 PM IST</sub>
+<sub>🔄 Auto-updated by GitHub Actions · last refresh 04 Dec 2026, 01:36 PM IST</sub>
 <!-- LAST-UPDATED:END -->
 </p>
 
