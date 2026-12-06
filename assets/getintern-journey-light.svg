@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="592" viewBox="0 0 1120 592" role="img" aria-labelledby="title desc">
-  <title id="title">GetIntern cybersecurity journey — Weeks 1 to 6</title>
-  <desc id="desc">A six-card visual timeline covering network reconnaissance, TCP and UDP port auditing, Linux system auditing and hardening, authentication log analysis, and BruteForce Sentinel incident detection.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="610" viewBox="0 0 1240 610" role="img" aria-labelledby="title desc">
+  <title id="title">GetIntern cybersecurity journey — Weeks 1 to 8</title>
+  <desc id="desc">An eight-card light-theme visual timeline of the completed GetIntern cybersecurity internship covering network reconnaissance, TCP/UDP port auditing, Linux system auditing, Linux hardening, log extraction and authentication failure aggregation, brute force detection, cryptographic hashing and file integrity monitoring, and OWASP vulnerability auditing.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#f5f8fc"/>
@@ -11,94 +11,132 @@
       <stop offset="1" stop-color="#047857" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1120" height="592" rx="24" fill="url(#background)"/>
-  <circle cx="1010" cy="44" r="190" fill="url(#glow)"/>
-  <rect x="1" y="1" width="1118" height="590" rx="23" fill="none" stroke="#d7e1eb" stroke-width="1.2"/>
+  <rect width="1240" height="610" rx="24" fill="url(#background)"/>
+  <circle cx="1130" cy="44" r="200" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1238" height="608" rx="23" fill="none" stroke="#d7e1eb" stroke-width="1.2"/>
   <rect x="30" y="28" width="7" height="22" rx="3.5" fill="#047857"/>
-  <text x="50" y="44" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="750" letter-spacing="2" fill="#047857">GETINTERN  /  CYBERSECURITY INTERNSHIP</text>
-  <text x="30" y="91" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="760" letter-spacing="-.8" fill="#0f172a">From network discovery to incident detection</text>
-  <text x="31" y="121" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#526277">Six documented practicals across reconnaissance, Linux security and defensive detection.</text>
-  <rect x="931" y="30" width="158" height="84" rx="15" fill="#e9f6f0" stroke="#d7e1eb"/>
-  <text x="950" y="73" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="780" fill="#0f172a">06</text>
-  <text x="950" y="94" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="750" letter-spacing="1" fill="#526277">WEEKS DOCUMENTED</text>
-  
-  <g>
-    <rect x="28" y="164" width="340" height="182" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
-    <rect x="28" y="180" width="4" height="150" rx="2" fill="#34d399"/>
-    <rect x="48" y="182" width="78" height="25" rx="12.5" fill="#f0f4f8" stroke="#d7e1eb" stroke-width=".7"/>
-    <text x="87" y="199" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="750" letter-spacing="1" fill="#34d399">WEEK 01</text>
-    <text x="346" y="199" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1" fill="#526277">RECON</text>
-    <circle cx="59" cy="242" r="3" fill="#34d399"/>
-    <text x="72" y="249" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">Network reconnaissance</text>
-    <text x="50" y="279" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#526277">Host discovery and local network mapping.</text>
-    <line x1="50" y1="303" x2="346" y2="303" stroke="#dbe4ee" stroke-width="1"/>
-    <text x="50" y="323" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.15" fill="#34d399">DISCOVERY</text>
-    <text x="346" y="323" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="650" fill="#718096">01 / 06</text>
+  <text x="50" y="44" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="750" letter-spacing="2" fill="#047857">GETINTERN  /  CYBERSECURITY INTERNSHIP  ·  COMPLETED</text>
+  <text x="30" y="91" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="760" letter-spacing="-.8" fill="#0f172a">From network discovery to OWASP remediation</text>
+  <text x="31" y="121" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#475569">Eight completed practicals across reconnaissance, Linux hardening, detection, file integrity, and web security.</text>
+  <rect x="1052" y="30" width="160" height="84" rx="15" fill="#e6f5ee" stroke="#bce3d0"/>
+  <text x="1072" y="73" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="780" fill="#0f172a">08</text>
+  <text x="1072" y="94" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9.5" font-weight="750" letter-spacing="1" fill="#047857">WEEKS COMPLETED</text>
+
+  <!-- Row 1: Weeks 1-4 -->
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="28" y="160" width="281" height="192" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
+    <rect x="28" y="176" width="4" height="160" rx="2" fill="#059669"/>
+    <rect x="48" y="178" width="76" height="24" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width=".8"/>
+    <text x="86" y="194" text-anchor="middle" font-size="10.5" font-weight="750" letter-spacing="1" fill="#047857">WEEK 01</text>
+    <text x="289" y="194" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#475569">RECON</text>
+    <circle cx="57" cy="232" r="3" fill="#047857"/>
+    <text x="69" y="237" font-size="16.5" font-weight="700" fill="#0f172a">Network Reconnaissance</text>
+    <text x="48" y="266" font-size="12.5" fill="#475569">Host discovery and local network</text>
+    <text x="48" y="285" font-size="12.5" fill="#475569">mapping with Nmap.</text>
+    <line x1="48" y1="306" x2="289" y2="306" stroke="#dbe4ee" stroke-width="1"/>
+    <text x="48" y="329" font-size="9.8" font-weight="700" letter-spacing="1" fill="#047857">DISCOVERY</text>
+    <text x="289" y="329" text-anchor="end" font-size="10" font-weight="650" fill="#64748b">01 / 08</text>
   </g>
-  <g>
-    <rect x="390" y="164" width="340" height="182" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
-    <rect x="390" y="180" width="4" height="150" rx="2" fill="#38bdf8"/>
-    <rect x="410" y="182" width="78" height="25" rx="12.5" fill="#f0f4f8" stroke="#d7e1eb" stroke-width=".7"/>
-    <text x="449" y="199" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="750" letter-spacing="1" fill="#38bdf8">WEEK 02</text>
-    <text x="708" y="199" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1" fill="#526277">PORT AUDIT</text>
-    <circle cx="421" cy="242" r="3" fill="#38bdf8"/>
-    <text x="434" y="249" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">TCP/UDP port auditing</text>
-    <text x="412" y="279" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#526277">Review exposed ports and reachable services.</text>
-    <line x1="412" y1="303" x2="708" y2="303" stroke="#dbe4ee" stroke-width="1"/>
-    <text x="412" y="323" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.15" fill="#38bdf8">ATTACK SURFACE</text>
-    <text x="708" y="323" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="650" fill="#718096">02 / 06</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="329" y="160" width="281" height="192" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
+    <rect x="329" y="176" width="4" height="160" rx="2" fill="#0284c7"/>
+    <rect x="349" y="178" width="76" height="24" rx="12" fill="#f0f9ff" stroke="#bae6fd" stroke-width=".8"/>
+    <text x="387" y="194" text-anchor="middle" font-size="10.5" font-weight="750" letter-spacing="1" fill="#0369a1">WEEK 02</text>
+    <text x="590" y="194" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#475569">PORT AUDIT</text>
+    <circle cx="358" cy="232" r="3" fill="#0369a1"/>
+    <text x="370" y="237" font-size="16.5" font-weight="700" fill="#0f172a">Port Auditing</text>
+    <text x="349" y="266" font-size="12.5" fill="#475569">TCP/UDP port scanning, service</text>
+    <text x="349" y="285" font-size="12.5" fill="#475569">fingerprinting &amp; attack surface.</text>
+    <line x1="349" y1="306" x2="590" y2="306" stroke="#dbe4ee" stroke-width="1"/>
+    <text x="349" y="329" font-size="9.8" font-weight="700" letter-spacing="1" fill="#0369a1">ATTACK SURFACE</text>
+    <text x="590" y="329" text-anchor="end" font-size="10" font-weight="650" fill="#64748b">02 / 08</text>
   </g>
-  <g>
-    <rect x="752" y="164" width="340" height="182" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
-    <rect x="752" y="180" width="4" height="150" rx="2" fill="#a78bfa"/>
-    <rect x="772" y="182" width="78" height="25" rx="12.5" fill="#f0f4f8" stroke="#d7e1eb" stroke-width=".7"/>
-    <text x="811" y="199" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="750" letter-spacing="1" fill="#a78bfa">WEEK 03</text>
-    <text x="1070" y="199" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1" fill="#526277">LINUX AUDIT</text>
-    <circle cx="783" cy="242" r="3" fill="#a78bfa"/>
-    <text x="796" y="249" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">Linux system auditing</text>
-    <text x="774" y="279" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#526277">Inspect configuration and system security.</text>
-    <line x1="774" y1="303" x2="1070" y2="303" stroke="#dbe4ee" stroke-width="1"/>
-    <text x="774" y="323" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.15" fill="#a78bfa">SYSTEM VISIBILITY</text>
-    <text x="1070" y="323" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="650" fill="#718096">03 / 06</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="630" y="160" width="281" height="192" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
+    <rect x="630" y="176" width="4" height="160" rx="2" fill="#7c3aed"/>
+    <rect x="650" y="178" width="76" height="24" rx="12" fill="#f5f3ff" stroke="#ddd6fe" stroke-width=".8"/>
+    <text x="688" y="194" text-anchor="middle" font-size="10.5" font-weight="750" letter-spacing="1" fill="#6d28d9">WEEK 03</text>
+    <text x="891" y="194" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#475569">LINUX AUDIT</text>
+    <circle cx="659" cy="232" r="3" fill="#6d28d9"/>
+    <text x="671" y="237" font-size="16.5" font-weight="700" fill="#0f172a">Linux System Auditing</text>
+    <text x="650" y="266" font-size="12.5" fill="#475569">Inspecting configuration, users,</text>
+    <text x="650" y="285" font-size="12.5" fill="#475569">services &amp; system security.</text>
+    <line x1="650" y1="306" x2="891" y2="306" stroke="#dbe4ee" stroke-width="1"/>
+    <text x="650" y="329" font-size="9.8" font-weight="700" letter-spacing="1" fill="#6d28d9">SYSTEM VISIBILITY</text>
+    <text x="891" y="329" text-anchor="end" font-size="10" font-weight="650" fill="#64748b">03 / 08</text>
   </g>
-  <g>
-    <rect x="28" y="366" width="340" height="182" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
-    <rect x="28" y="382" width="4" height="150" rx="2" fill="#fbbf24"/>
-    <rect x="48" y="384" width="78" height="25" rx="12.5" fill="#f0f4f8" stroke="#d7e1eb" stroke-width=".7"/>
-    <text x="87" y="401" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="750" letter-spacing="1" fill="#fbbf24">WEEK 04</text>
-    <text x="346" y="401" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1" fill="#526277">HARDENING</text>
-    <circle cx="59" cy="444" r="3" fill="#fbbf24"/>
-    <text x="72" y="451" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">Linux system hardening</text>
-    <text x="50" y="481" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#526277">Apply safeguards and reduce system exposure.</text>
-    <line x1="50" y1="505" x2="346" y2="505" stroke="#dbe4ee" stroke-width="1"/>
-    <text x="50" y="525" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.15" fill="#fbbf24">DEFENSE</text>
-    <text x="346" y="525" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="650" fill="#718096">04 / 06</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="931" y="160" width="281" height="192" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
+    <rect x="931" y="176" width="4" height="160" rx="2" fill="#d97706"/>
+    <rect x="951" y="178" width="76" height="24" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width=".8"/>
+    <text x="989" y="194" text-anchor="middle" font-size="10.5" font-weight="750" letter-spacing="1" fill="#b45309">WEEK 04</text>
+    <text x="1192" y="194" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#475569">HARDENING</text>
+    <circle cx="960" cy="232" r="3" fill="#b45309"/>
+    <text x="972" y="237" font-size="16.5" font-weight="700" fill="#0f172a">Linux Hardening</text>
+    <text x="951" y="266" font-size="12.5" fill="#475569">Bash automation, UFW firewall,</text>
+    <text x="951" y="285" font-size="12.5" fill="#475569">permissions &amp; SSH safeguards.</text>
+    <line x1="951" y1="306" x2="1192" y2="306" stroke="#dbe4ee" stroke-width="1"/>
+    <text x="951" y="329" font-size="9.8" font-weight="700" letter-spacing="1" fill="#b45309">DEFENSE</text>
+    <text x="1192" y="329" text-anchor="end" font-size="10" font-weight="650" fill="#64748b">04 / 08</text>
   </g>
-  <g>
-    <rect x="390" y="366" width="340" height="182" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
-    <rect x="390" y="382" width="4" height="150" rx="2" fill="#2dd4bf"/>
-    <rect x="410" y="384" width="78" height="25" rx="12.5" fill="#f0f4f8" stroke="#d7e1eb" stroke-width=".7"/>
-    <text x="449" y="401" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="750" letter-spacing="1" fill="#2dd4bf">WEEK 05</text>
-    <text x="708" y="401" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1" fill="#526277">LOG ANALYSIS</text>
-    <circle cx="421" cy="444" r="3" fill="#2dd4bf"/>
-    <text x="434" y="451" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">Log analysis &amp; aggregation</text>
-    <text x="412" y="481" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#526277">Parse auth logs and aggregate failed logins.</text>
-    <line x1="412" y1="505" x2="708" y2="505" stroke="#dbe4ee" stroke-width="1"/>
-    <text x="412" y="525" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.15" fill="#2dd4bf">DEFENSIVE TELEMETRY</text>
-    <text x="708" y="525" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="650" fill="#718096">05 / 06</text>
+
+  <!-- Row 2: Weeks 5-8 -->
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="28" y="372" width="281" height="192" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
+    <rect x="28" y="388" width="4" height="160" rx="2" fill="#0d9488"/>
+    <rect x="48" y="390" width="76" height="24" rx="12" fill="#f0fdfa" stroke="#99f6e4" stroke-width=".8"/>
+    <text x="86" y="406" text-anchor="middle" font-size="10.5" font-weight="750" letter-spacing="1" fill="#0f766e">WEEK 05</text>
+    <text x="289" y="406" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#475569">LOG ANALYSIS</text>
+    <circle cx="57" cy="440" r="3" fill="#0f766e"/>
+    <text x="69" y="445" font-size="16" font-weight="700" fill="#0f172a">Log Extraction &amp; Auth</text>
+    <text x="69" y="466" font-size="16" font-weight="700" fill="#0f172a">Failure Aggregation</text>
+    <text x="48" y="494" font-size="12.5" fill="#475569">SSH auth log parsing &amp; IP summary.</text>
+    <line x1="48" y1="518" x2="289" y2="518" stroke="#dbe4ee" stroke-width="1"/>
+    <text x="48" y="541" font-size="9.8" font-weight="700" letter-spacing="1" fill="#0f766e">DEFENSIVE TELEMETRY</text>
+    <text x="289" y="541" text-anchor="end" font-size="10" font-weight="650" fill="#64748b">05 / 08</text>
   </g>
-  <g>
-    <rect x="752" y="366" width="340" height="182" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
-    <rect x="752" y="382" width="4" height="150" rx="2" fill="#f472b6"/>
-    <rect x="772" y="384" width="78" height="25" rx="12.5" fill="#f0f4f8" stroke="#d7e1eb" stroke-width=".7"/>
-    <text x="811" y="401" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="750" letter-spacing="1" fill="#f472b6">WEEK 06</text>
-    <text x="1070" y="401" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1" fill="#526277">DETECTION</text>
-    <circle cx="783" cy="444" r="3" fill="#f472b6"/>
-    <text x="796" y="451" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#0f172a">BruteForce Sentinel</text>
-    <text x="774" y="481" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#526277">Sliding-window detection and incident alerting.</text>
-    <line x1="774" y1="505" x2="1070" y2="505" stroke="#dbe4ee" stroke-width="1"/>
-    <text x="774" y="525" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.15" fill="#f472b6">INCIDENT RESPONSE</text>
-    <text x="1070" y="525" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="650" fill="#718096">06 / 06</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="329" y="372" width="281" height="192" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
+    <rect x="329" y="388" width="4" height="160" rx="2" fill="#db2777"/>
+    <rect x="349" y="390" width="76" height="24" rx="12" fill="#fdf2f8" stroke="#fbcfe8" stroke-width=".8"/>
+    <text x="387" y="406" text-anchor="middle" font-size="10.5" font-weight="750" letter-spacing="1" fill="#be185d">WEEK 06</text>
+    <text x="590" y="406" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#475569">DETECTION</text>
+    <circle cx="358" cy="444" r="3" fill="#be185d"/>
+    <text x="370" y="449" font-size="16.5" font-weight="700" fill="#0f172a">Brute Force Detection</text>
+    <text x="349" y="478" font-size="12.5" fill="#475569">Sliding-window analysis, JSON</text>
+    <text x="349" y="497" font-size="12.5" fill="#475569">alerts &amp; mitigation advice.</text>
+    <line x1="349" y1="518" x2="590" y2="518" stroke="#dbe4ee" stroke-width="1"/>
+    <text x="349" y="541" font-size="9.8" font-weight="700" letter-spacing="1" fill="#be185d">INCIDENT RESPONSE</text>
+    <text x="590" y="541" text-anchor="end" font-size="10" font-weight="650" fill="#64748b">06 / 08</text>
   </g>
-  <text x="560" y="579" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#526277">DISCOVER  →  AUDIT  →  HARDEN  →  ANALYZE  →  DETECT</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="630" y="372" width="281" height="192" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
+    <rect x="630" y="388" width="4" height="160" rx="2" fill="#2563eb"/>
+    <rect x="650" y="390" width="76" height="24" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width=".8"/>
+    <text x="688" y="406" text-anchor="middle" font-size="10.5" font-weight="750" letter-spacing="1" fill="#1d4ed8">WEEK 07</text>
+    <text x="891" y="406" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#475569">INTEGRITY</text>
+    <circle cx="659" cy="440" r="3" fill="#1d4ed8"/>
+    <text x="671" y="445" font-size="16" font-weight="700" fill="#0f172a">Cryptographic Hashing &amp;</text>
+    <text x="671" y="466" font-size="16" font-weight="700" fill="#0f172a">File Integrity Monitoring</text>
+    <text x="650" y="494" font-size="12.5" fill="#475569">SHA-256 baselines &amp; tamper alerts.</text>
+    <line x1="650" y1="518" x2="891" y2="518" stroke="#dbe4ee" stroke-width="1"/>
+    <text x="650" y="541" font-size="9.8" font-weight="700" letter-spacing="1" fill="#1d4ed8">FILE INTEGRITY</text>
+    <text x="891" y="541" text-anchor="end" font-size="10" font-weight="650" fill="#64748b">07 / 08</text>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="931" y="372" width="281" height="192" rx="17" fill="#ffffff" stroke="#d7e1eb" stroke-width="1.2"/>
+    <rect x="931" y="388" width="4" height="160" rx="2" fill="#dc2626"/>
+    <rect x="951" y="390" width="76" height="24" rx="12" fill="#fef2f2" stroke="#fecaca" stroke-width=".8"/>
+    <text x="989" y="406" text-anchor="middle" font-size="10.5" font-weight="750" letter-spacing="1" fill="#b91c1c">WEEK 08</text>
+    <text x="1192" y="406" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#475569">WEB AUDIT</text>
+    <circle cx="960" cy="444" r="3" fill="#b91c1c"/>
+    <text x="972" y="449" font-size="16.5" font-weight="700" fill="#0f172a">OWASP Vulnerability Audit</text>
+    <text x="951" y="478" font-size="12.5" fill="#475569">SQLi &amp; XSS assessment with</text>
+    <text x="951" y="497" font-size="12.5" fill="#475569">secure code remediation.</text>
+    <line x1="951" y1="518" x2="1192" y2="518" stroke="#dbe4ee" stroke-width="1"/>
+    <text x="951" y="541" font-size="9.8" font-weight="700" letter-spacing="1" fill="#b91c1c">APP SECURITY</text>
+    <text x="1192" y="541" text-anchor="end" font-size="10" font-weight="650" fill="#64748b">08 / 08</text>
+  </g>
+
+  <text x="620" y="592" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#475569">DISCOVER  →  AUDIT  →  HARDEN  →  ANALYZE  →  DETECT  →  INTEGRITY  →  REMEDIATE</text>
 </svg>
