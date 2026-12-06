@@ -48,7 +48,7 @@ I like understanding how systems work, how they fail, and how to make them harde
 <!-- LATEST-PROJECTS:START -->
 | Project | What it does | Language | Updated |
 |---|---|---|---|
-| [**owasp-sqli-xss-audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | OWASP vulnerability assessment and secure code remediation for SQL Injection and… | PHP | 5 days ago |
+| [**owasp-sqli-xss-audit**](https://github.com/injmam089/owasp-sqli-xss-audit) | OWASP vulnerability assessment and secure code remediation for SQL Injection and… | PHP | 6 days ago |
 | [**sha256-file-integrity-monitor**](https://github.com/injmam089/sha256-file-integrity-monitor) | Python-based File Integrity Monitoring (FIM) tool using SHA-256 cryptographic hashing… | Python | 13 days ago |
 | [**security-policy-gap-analysis**](https://github.com/injmam089/security-policy-gap-analysis) | Cybersecurity policy review and gap analysis with NIST/ISO-aligned improvement… | Docs | 18 days ago |
 | [**incident-response-simulation**](https://github.com/injmam089/incident-response-simulation) | Defensive Incident Response Simulation covering Incident Detection, Security Triage… | Docs | 18 days ago |
@@ -59,16 +59,16 @@ I like understanding how systems work, how they fail, and how to make them harde
 
 <!-- RECENT-ACTIVITY:START -->
 1. 🔨 Pushed updates to [sentinel-fim](https://github.com/injmam089/sentinel-fim) <sub>· 3 days ago</sub>
-2. 🔨 Pushed updates to [owasp-sqli-xss-audit](https://github.com/injmam089/owasp-sqli-xss-audit) <sub>· 5 days ago</sub>
+2. 🔨 Pushed updates to [owasp-sqli-xss-audit](https://github.com/injmam089/owasp-sqli-xss-audit) <sub>· 6 days ago</sub>
 3. 📝 Opened an issue in [portfolio](https://github.com/injmam089/portfolio) <sub>· 12 days ago</sub>
 4. 🔨 Pushed updates to [sha256-file-integrity-monitor](https://github.com/injmam089/sha256-file-integrity-monitor) <sub>· 13 days ago</sub>
-5. 🔨 Pushed updates to [incident-response-simulation](https://github.com/injmam089/incident-response-simulation) <sub>· 18 days ago</sub>
-6. 🔨 Pushed updates to [network-security-assessment](https://github.com/injmam089/network-security-assessment) <sub>· 18 days ago</sub>
+5. 🔨 Pushed updates to [network-security-assessment](https://github.com/injmam089/network-security-assessment) <sub>· 18 days ago</sub>
+6. 🔨 Pushed updates to [cyber-threat-landscape-analysis](https://github.com/injmam089/cyber-threat-landscape-analysis) <sub>· 18 days ago</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 <p align="right">
 <!-- LAST-UPDATED:START -->
-<sub>🔄 Auto-updated by GitHub Actions · last refresh 06 Dec 2026, 02:18 AM IST</sub>
+<sub>🔄 Auto-updated by GitHub Actions · last refresh 06 Dec 2026, 01:29 PM IST</sub>
 <!-- LAST-UPDATED:END -->
 </p>
 
