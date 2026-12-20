@@ -62,12 +62,11 @@ I like understanding how systems work, how they fail, and how to make them harde
 2. 🔨 Pushed updates to [owasp-sqli-xss-audit](https://github.com/injmam089/owasp-sqli-xss-audit) <sub>· 19 days ago</sub>
 3. 📝 Opened an issue in [portfolio](https://github.com/injmam089/portfolio) <sub>· 26 days ago</sub>
 4. 🔨 Pushed updates to [sha256-file-integrity-monitor](https://github.com/injmam089/sha256-file-integrity-monitor) <sub>· 27 days ago</sub>
-5. 🔨 Pushed updates to [cyber-threat-landscape-analysis](https://github.com/injmam089/cyber-threat-landscape-analysis) <sub>· 18 Nov 2026</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 <p align="right">
 <!-- LAST-UPDATED:START -->
-<sub>🔄 Auto-updated by GitHub Actions · last refresh 20 Dec 2026, 03:05 AM IST</sub>
+<sub>🔄 Auto-updated by GitHub Actions · last refresh 20 Dec 2026, 10:59 AM IST</sub>
 <!-- LAST-UPDATED:END -->
 </p>
 
