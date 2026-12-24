@@ -60,13 +60,12 @@ I like understanding how systems work, how they fail, and how to make them harde
 <!-- RECENT-ACTIVITY:START -->
 1. 🔨 Pushed updates to [sentinel-fim](https://github.com/injmam089/sentinel-fim) <sub>· 21 days ago</sub>
 2. 🔨 Pushed updates to [owasp-sqli-xss-audit](https://github.com/injmam089/owasp-sqli-xss-audit) <sub>· 23 days ago</sub>
-3. 📝 Opened an issue in [portfolio](https://github.com/injmam089/portfolio) <sub>· 24 Nov 2026</sub>
-4. 🔨 Pushed updates to [sha256-file-integrity-monitor](https://github.com/injmam089/sha256-file-integrity-monitor) <sub>· 22 Nov 2026</sub>
+3. 🔨 Pushed updates to [sha256-file-integrity-monitor](https://github.com/injmam089/sha256-file-integrity-monitor) <sub>· 22 Nov 2026</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 <p align="right">
 <!-- LAST-UPDATED:START -->
-<sub>🔄 Auto-updated by GitHub Actions · last refresh 24 Dec 2026, 04:53 AM IST</sub>
+<sub>🔄 Auto-updated by GitHub Actions · last refresh 24 Dec 2026, 12:04 PM IST</sub>
 <!-- LAST-UPDATED:END -->
 </p>
 
